@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# ローカルの本番接続情報を分けたい場合（任意）
+public_html/config.local.php
+
+# アップロード一時 / ログ
+*.log
